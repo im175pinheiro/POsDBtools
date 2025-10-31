@@ -1,0 +1,47 @@
+version: "3.9"
+
+services:
+  db:
+    image: mariadb:11
+    container_name: POsDBtools_db 
+    restart: always
+    environment:
+      MYSQL_ROOT_PASSWORD: ${DB_PASSWORD}
+      MYSQL_DATABASE: ${DB_NAME}
+      MYSQL_USER: ${DB_USER}
+      MYSQL_PASSWORD: ${DB_PASSWORD}
+    ports:
+      - "${DB_PORT}:3306"
+    command: --character-set-server=utf8mb4 --collation-server=utf8mb4_unicode_ci
+    healthcheck:
+      test: ["CMD", "mariadb-admin", "ping", "-h", "localhost", "-p${DB_PASSWORD}"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 30s
+
+
+  shiny:
+    build: .
+    container_name: POsDBtools_shiny
+    restart: always
+    env_file:
+      - .env
+    ports:
+      - "8000:8000"
+    depends_on:
+      db:
+        # Docker Compose will wait until MariaDB passes the
+        # health check before starting the Shiny container.
+        condition: service_healthy
+
+    # Ensures the working directory is set to /app inside the container
+    # This sets the default working directory inside the container
+    # when running any commands in the Dockerfile itself.
+    working_dir: /app
+
+    # When using volumes, Docker doesn't literally 'copy' files - it mounts them. 
+    # That means it gives the container live access to the local folders.
+    volumes: # effectively replaces the container's copy of the directory with the local one.
+      - ./logs:/app/logs #keep logs persistant, ie. not deleted when container stops
+      - ./existing_files:/app/existing_files #keep cached files persistant

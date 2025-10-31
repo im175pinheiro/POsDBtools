@@ -1,0 +1,13 @@
+Dockerfile
+
+__pycache__/
+*.pyc
+*.pyo
+
+.venv/
+venv/
+
+.vscode/
+.DS_store
+
+#.env

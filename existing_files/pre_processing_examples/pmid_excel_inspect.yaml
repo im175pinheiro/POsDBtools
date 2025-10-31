@@ -1,0 +1,44 @@
+New ID: ''
+Overall Result: ''
+Panel ordered: '' #INCLUDE_PS
+Sex: ''
+Clinical Indication: '' #INCLUDE_PS
+Ethnicity: '' #INCLUDE_PS
+Dis Status: '' #INCLUDE_PS
+Cancer type(s): '' #INCLUDE_PS
+MOH Referral Criteria: '' #INCLUDE_PS
+IHC Result: '' #INCLUDE_PS
+Family History: '' #INCLUDE_PS
+MSI: '' #INCLUDE_PS
+Diagnosis Age: '' #INCLUDE_PS
+Clinical Indication 2: '' #INCLUDE_PS
+Classification_1: '' #INCLUDE_MAIN
+Gene_1: '' #INCLUDE_VARIANTS
+cDNA_1: ''
+Protein_1: '' #INCLUDE_MAIN
+DNA impact_1: ''
+Protein impact_1: '' #INCLUDE_MAIN
+Classification_2: '' #INCLUDE_MAIN
+Gene_2: '' #INCLUDE_VARIANTS
+cDNA_2: ''
+Protein_2: '' #INCLUDE_MAIN
+DNA Impact_2: ''
+Protein impact_2: '' #INCLUDE_MAIN
+Classification_3: '' #INCLUDE_MAIN
+Gene_3: '' #INCLUDE_VARIANTS
+cDNA_3: ''
+Protein_3: '' #INCLUDE_MAIN
+DNA impact_3: '' 
+Protein impact_3: ''
+Classification_4: '' #INCLUDE_MAIN
+Gene_4: '' #INCLUDE_VARIANTS
+cDNA_4: ''
+Protein_4: '' #INCLUDE_MAIN
+DNA impact_4: ''
+Protein impact_4: '' #INCLUDE_MAIN
+Classification_5: '' #INCLUDE_MAIN
+Gene_5: '' #INCLUDE_VARIANTS
+cDNA_5: ''
+Protein_5: '' #INCLUDE_MAIN
+DNA Impact_5: ''
+Protein Impact_5: '' #INCLUDE_MAIN

@@ -1,0 +1,1622 @@
+ClinVar XML Inspector
+--------------------------------------------------------------------------------
+Proband ID: P0015
+Variant: 1
+Excel file: 432_2020_3377_MOESM1_ESM.xlsx
+Gene: RAD51C
+cDNA: c.245A>G
+Protein: p.His82Arg
+ClinVar IDs found: ['538766']
+--------------------------------------------------------------------------------
+
+Fetching ClinVar XML for ID: 538766
+URL: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi
+Parameters: {'db': 'clinvar', 'rettype': 'vcv', 'is_variationid': 'true', 'id': '538766', 'from_esearch': 'true'}
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+COMPLETE XML RESPONSE:
+--------------------------------------------------------------------------------
+<?xml version="1.0" ?>
+<ClinVarResult-Set>
+  <VariationArchive VariationID="538766" VariationName="NM_058216.3(RAD51C):c.245A&gt;G (p.His82Arg)" VariationType="single nucleotide variant" Accession="VCV000538766" Version="18" RecordType="classified" NumberOfSubmissions="5" NumberOfSubmitters="5" DateLastUpdated="2025-05-17" DateCreated="2018-05-28" MostRecentSubmission="2025-04-28">
+    
+  
+    <RecordStatus>current</RecordStatus>
+    
+  
+    <Species>Homo sapiens</Species>
+    
+  
+    <ClassifiedRecord>
+      
+    
+      <SimpleAllele AlleleID="531772" VariationID="538766">
+        
+      
+        <GeneList>
+          
+        
+          <Gene Symbol="RAD51C" FullName="RAD51 paralog C" GeneID="5889" HGNC_ID="HGNC:9820" Source="submitted" RelationshipType="within single gene">
+            
+          
+            <Location>
+              
+            
+              <CytogeneticLocation>17q22</CytogeneticLocation>
+              
+            
+              <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="17" Accession="NC_000017.11" start="58692573" stop="58735611" display_start="58692573" display_stop="58735611" Strand="+"/>
+              
+            
+              <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="17" Accession="NC_000017.10" start="56769962" stop="56811691" display_start="56769962" display_stop="56811691" Strand="+"/>
+              
+          
+            </Location>
+            
+          
+            <OMIM>602774</OMIM>
+            
+          
+            <Haploinsufficiency last_evaluated="2020-07-08" ClinGen="https://www.ncbi.nlm.nih.gov/projects/dbvar/ISCA/isca_gene.cgi?sym=RAD51C">Sufficient evidence for dosage pathogenicity</Haploinsufficiency>
+            
+          
+            <Triplosensitivity last_evaluated="2020-07-08" ClinGen="https://www.ncbi.nlm.nih.gov/projects/dbvar/ISCA/isca_gene.cgi?sym=RAD51C">No evidence available</Triplosensitivity>
+            
+        
+          </Gene>
+          
+      
+        </GeneList>
+        
+      
+        <Name>NM_058216.3(RAD51C):c.245A&gt;G (p.His82Arg)</Name>
+        
+      
+        <CanonicalSPDI>NC_000017.11:58695029:A:G</CanonicalSPDI>
+        
+      
+        <VariantType>single nucleotide variant</VariantType>
+        
+      
+        <Location>
+          
+        
+          <CytogeneticLocation>17q22</CytogeneticLocation>
+          
+        
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" forDisplay="true" AssemblyStatus="current" Chr="17" Accession="NC_000017.11" start="58695030" stop="58695030" display_start="58695030" display_stop="58695030" variantLength="1" positionVCF="58695030" referenceAlleleVCF="A" alternateAlleleVCF="G"/>
+          
+        
+          <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="17" Accession="NC_000017.10" start="56772391" stop="56772391" display_start="56772391" display_stop="56772391" variantLength="1" positionVCF="56772391" referenceAlleleVCF="A" alternateAlleleVCF="G"/>
+          
+      
+        </Location>
+        
+      
+        <ProteinChange>H82R</ProteinChange>
+        
+      
+        <HGVSlist>
+          
+        
+          <HGVS Assembly="GRCh37" Type="genomic, top-level">
+            
+          
+            <NucleotideExpression sequenceAccessionVersion="NC_000017.10" sequenceAccession="NC_000017" sequenceVersion="10" change="g.56772391A&gt;G" Assembly="GRCh37">
+              
+            
+              <Expression>NC_000017.10:g.56772391A&gt;G</Expression>
+              
+          
+            </NucleotideExpression>
+            
+        
+          </HGVS>
+          
+        
+          <HGVS Assembly="GRCh38" Type="genomic, top-level">
+            
+          
+            <NucleotideExpression sequenceAccessionVersion="NC_000017.11" sequenceAccession="NC_000017" sequenceVersion="11" change="g.58695030A&gt;G" Assembly="GRCh38">
+              
+            
+              <Expression>NC_000017.11:g.58695030A&gt;G</Expression>
+              
+          
+            </NucleotideExpression>
+            
+        
+          </HGVS>
+          
+        
+          <HGVS Type="genomic">
+            
+          
+            <NucleotideExpression sequenceAccessionVersion="NG_023199.1" sequenceAccession="NG_023199" sequenceVersion="1" change="g.7429A&gt;G">
+              
+            
+              <Expression>NG_023199.1:g.7429A&gt;G</Expression>
+              
+          
+            </NucleotideExpression>
+            
+        
+          </HGVS>
+          
+        
+          <HGVS Type="genomic">
+            
+          
+            <NucleotideExpression sequenceAccessionVersion="NG_047169.1" sequenceAccession="NG_047169" sequenceVersion="1" change="g.2050T&gt;C">
+              
+            
+              <Expression>NG_047169.1:g.2050T&gt;C</Expression>
+              
+          
+            </NucleotideExpression>
+            
+        
+          </HGVS>
+          
+        
+          <HGVS Type="coding">
+            
+          
+            <NucleotideExpression sequenceAccessionVersion="NM_002876.4" sequenceAccession="NM_002876" sequenceVersion="4" change="c.245A&gt;G">
+              
+            
+              <Expression>NM_002876.4:c.245A&gt;G</Expression>
+              
+          
+            </NucleotideExpression>
+            
+          
+            <ProteinExpression sequenceAccessionVersion="NP_002867.1" sequenceAccession="NP_002867" sequenceVersion="1" change="p.His82Arg" singleLetterProteinChange="H82R">
+              
+            
+              <Expression>NP_002867.1:p.His82Arg</Expression>
+              
+          
+            </ProteinExpression>
+            
+          
+            <MolecularConsequence ID="SO:0001583" Type="missense variant" DB="SO"/>
+            
+        
+          </HGVS>
+          
+        
+          <HGVS Type="coding">
+            
+          
+            <NucleotideExpression sequenceAccessionVersion="NM_058216.3" sequenceAccession="NM_058216" sequenceVersion="3" change="c.245A&gt;G" MANESelect="true">
+              
+            
+              <Expression>NM_058216.3:c.245A&gt;G</Expression>
+              
+          
+            </NucleotideExpression>
+            
+          
+            <ProteinExpression sequenceAccessionVersion="NP_478123.1" sequenceAccession="NP_478123" sequenceVersion="1" change="p.His82Arg" singleLetterProteinChange="H82R">
+              
+            
+              <Expression>NP_478123.1:p.His82Arg</Expression>
+              
+          
+            </ProteinExpression>
+            
+          
+            <MolecularConsequence ID="SO:0001583" Type="missense variant" DB="SO"/>
+            
+        
+          </HGVS>
+          
+        
+          <HGVS Type="non-coding">
+            
+          
+            <NucleotideExpression sequenceAccessionVersion="NR_103872.2" sequenceAccession="NR_103872" sequenceVersion="2" change="n.287A&gt;G">
+              
+            
+              <Expression>NR_103872.2:n.287A&gt;G</Expression>
+              
+          
+            </NucleotideExpression>
+            
+          
+            <MolecularConsequence ID="SO:0001619" Type="non-coding transcript variant" DB="SO"/>
+            
+        
+          </HGVS>
+          
+        
+          <HGVS Type="non-coding">
+            
+          
+            <NucleotideExpression sequenceAccessionVersion="NR_103873.1" sequenceAccession="NR_103873" sequenceVersion="1" change="n.213A&gt;G">
+              
+            
+              <Expression>NR_103873.1:n.213A&gt;G</Expression>
+              
+          
+            </NucleotideExpression>
+            
+          
+            <MolecularConsequence ID="SO:0001619" Type="non-coding transcript variant" DB="SO"/>
+            
+        
+          </HGVS>
+          
+        
+          <HGVS Type="genomic">
+            
+          
+            <NucleotideExpression sequenceAccessionVersion="LRG_314" sequenceAccession="LRG_314">
+              
+            
+              <Expression>LRG_314:g.7429A&gt;G</Expression>
+              
+          
+            </NucleotideExpression>
+            
+        
+          </HGVS>
+          
+        
+          <HGVS Type="coding">
+            
+          
+            <NucleotideExpression sequenceAccessionVersion="LRG_314t1" sequenceAccession="LRG_314t1">
+              
+            
+              <Expression>LRG_314t1:c.245A&gt;G</Expression>
+              
+          
+            </NucleotideExpression>
+            
+        
+          </HGVS>
+          
+      
+        </HGVSlist>
+        
+      
+        <XRefList>
+          
+        
+          <XRef ID="CA400340343" DB="ClinGen"/>
+          
+        
+          <XRef Type="rs" ID="1555593600" DB="dbSNP"/>
+          
+      
+        </XRefList>
+        
+      
+        <AlleleFrequencyList>
+          
+        
+          <AlleleFrequency Value="0.00000" Source="The Genome Aggregation Database (gnomAD), exomes"/>
+          
+      
+        </AlleleFrequencyList>
+        
+    
+      </SimpleAllele>
+      
+    
+      <RCVList>
+        
+      
+        <RCVAccession Title="NM_058216.3(RAD51C):c.245A&gt;G (p.His82Arg) AND Fanconi anemia complementation group O" Accession="RCV000648226" Version="11">
+          
+        
+          <ClassifiedConditionList TraitSetID="1880">
+            
+          
+            <ClassifiedCondition DB="MedGen" ID="C3150653">Fanconi anemia complementation group O</ClassifiedCondition>
+            
+        
+          </ClassifiedConditionList>
+          
+        
+          <RCVClassifications>
+            
+          
+            <GermlineClassification>
+              
+            
+              <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+              
+            
+              <Description DateLastEvaluated="2024-05-05" SubmissionCount="1">Uncertain significance</Description>
+              
+          
+            </GermlineClassification>
+            
+        
+          </RCVClassifications>
+          
+      
+        </RCVAccession>
+        
+      
+        <RCVAccession Title="NM_058216.3(RAD51C):c.245A&gt;G (p.His82Arg) AND Hereditary cancer-predisposing syndrome" Accession="RCV001191945" Version="6">
+          
+        
+          <ClassifiedConditionList TraitSetID="13598">
+            
+          
+            <ClassifiedCondition DB="MedGen" ID="C0027672">Hereditary cancer-predisposing syndrome</ClassifiedCondition>
+            
+        
+          </ClassifiedConditionList>
+          
+        
+          <RCVClassifications>
+            
+          
+            <GermlineClassification>
+              
+            
+              <ReviewStatus>criteria provided, conflicting classifications</ReviewStatus>
+              
+            
+              <Description DateLastEvaluated="2024-02-26" SubmissionCount="2">Conflicting classifications of pathogenicity</Description>
+              
+          
+            </GermlineClassification>
+            
+        
+          </RCVClassifications>
+          
+      
+        </RCVAccession>
+        
+      
+        <RCVAccession Title="NM_058216.3(RAD51C):c.245A&gt;G (p.His82Arg) AND Breast-ovarian cancer, familial, susceptibility to, 3" Accession="RCV003465410" Version="2">
+          
+        
+          <ClassifiedConditionList TraitSetID="1881">
+            
+          
+            <ClassifiedCondition DB="MedGen" ID="C3150659">Breast-ovarian cancer, familial, susceptibility to, 3</ClassifiedCondition>
+            
+        
+          </ClassifiedConditionList>
+          
+        
+          <RCVClassifications>
+            
+          
+            <GermlineClassification>
+              
+            
+              <ReviewStatus>criteria provided, multiple submitters, no conflicts</ReviewStatus>
+              
+            
+              <Description DateLastEvaluated="2023-08-31" SubmissionCount="2">Uncertain significance</Description>
+              
+          
+            </GermlineClassification>
+            
+        
+          </RCVClassifications>
+          
+      
+        </RCVAccession>
+        
+    
+      </RCVList>
+      
+    
+      <Classifications>
+        
+      
+        <GermlineClassification DateLastEvaluated="2024-05-05" NumberOfSubmissions="5" NumberOfSubmitters="5" DateCreated="2018-05-28" MostRecentSubmission="2025-04-28">
+          
+        
+          <ReviewStatus>criteria provided, conflicting classifications</ReviewStatus>
+          
+        
+          <Description>Conflicting classifications of pathogenicity</Description>
+          
+        
+          <Explanation DataSource="ClinVar" Type="public">Uncertain significance(4); Likely benign(1)</Explanation>
+          
+        
+          <Citation Type="general">
+            
+          
+            <ID Source="PubMed">32885271</ID>
+            
+        
+          </Citation>
+          
+        
+          <Comment DataSource="ClinVar" Type="public">Uncertain significance(4); Likely benign(1)</Comment>
+          
+        
+          <DescriptionHistory Dated="2024-04-28">
+            
+          
+            <Description>Uncertain significance</Description>
+            
+        
+          </DescriptionHistory>
+          
+        
+          <ConditionList>
+            
+          
+            <TraitSet ID="1881" Type="Disease" ContributesToAggregateClassification="true">
+              
+            
+              <Trait ID="6648" Type="Disease">
+                
+              
+                <Name>
+                  
+                
+                  <ElementValue Type="Alternate">RAD51C-Related Breast/Ovarian Cancer</ElementValue>
+                  
+              
+                </Name>
+                
+              
+                <Name>
+                  
+                
+                  <ElementValue Type="Preferred">Breast-ovarian cancer, familial, susceptibility to, 3</ElementValue>
+                  
+                
+                  <XRef ID="MONDO:0013253" DB="MONDO"/>
+                  
+              
+                </Name>
+                
+              
+                <Symbol>
+                  
+                
+                  <ElementValue Type="Alternate">BROVCA3</ElementValue>
+                  
+                
+                  <XRef Type="MIM" ID="613399" DB="OMIM"/>
+                  
+              
+                </Symbol>
+                
+              
+                <AttributeSet>
+                  
+                
+                  <Attribute Type="keyword">Neoplasm</Attribute>
+                  
+              
+                </AttributeSet>
+                
+              
+                <AttributeSet>
+                  
+                
+                  <Attribute Type="keyword">Hereditary cancer syndrome</Attribute>
+                  
+              
+                </AttributeSet>
+                
+              
+                <Citation Type="practice guideline" Abbrev="UK NICE, 2024">
+                  
+                
+                  <URL>https://www.nice.org.uk/guidance/ng241</URL>
+                  
+                
+                  <CitationText>UK NICE Guideline NG241, Ovarian cancer: identifying and managing familial and genetic risk, 2024</CitationText>
+                  
+              
+                </Citation>
+                
+              
+                <XRef ID="145" DB="Orphanet"/>
+                
+              
+                <XRef ID="C3150659" DB="MedGen"/>
+                
+              
+                <XRef ID="MONDO:0013253" DB="MONDO"/>
+                
+              
+                <XRef Type="MIM" ID="613399" DB="OMIM"/>
+                
+            
+              </Trait>
+              
+          
+            </TraitSet>
+            
+          
+            <TraitSet ID="13598" Type="Disease" ContributesToAggregateClassification="true">
+              
+            
+              <Trait ID="18746" Type="Disease">
+                
+              
+                <Name>
+                  
+                
+                  <ElementValue Type="Alternate">Tumor predisposition</ElementValue>
+                  
+              
+                </Name>
+                
+              
+                <Name>
+                  
+                
+                  <ElementValue Type="Alternate">Hereditary Cancer Syndrome</ElementValue>
+                  
+              
+                </Name>
+                
+              
+                <Name>
+                  
+                
+                  <ElementValue Type="Preferred">Hereditary cancer-predisposing syndrome</ElementValue>
+                  
+                
+                  <XRef ID="699346009" DB="SNOMED CT"/>
+                  
+              
+                </Name>
+                
+              
+                <Name>
+                  
+                
+                  <ElementValue Type="Alternate">Hereditary neoplastic syndrome</ElementValue>
+                  
+                
+                  <XRef ID="MONDO:0015356" DB="MONDO"/>
+                  
+              
+                </Name>
+                
+              
+                <Name>
+                  
+                
+                  <ElementValue Type="Alternate">Neoplastic Syndromes, Hereditary</ElementValue>
+                  
+                
+                  <XRef ID="D009386" DB="MeSH"/>
+                  
+              
+                </Name>
+                
+              
+                <AttributeSet>
+                  
+                
+                  <Attribute Type="keyword">Neoplasm</Attribute>
+                  
+              
+                </AttributeSet>
+                
+              
+                <AttributeSet>
+                  
+                
+                  <Attribute Type="keyword">Hereditary cancer syndrome</Attribute>
+                  
+              
+                </AttributeSet>
+                
+              
+                <AttributeSet>
+                  
+                
+                  <Attribute Type="GARD id" integerValue="19921"/>
+                  
+                
+                  <XRef ID="19921" DB="Office of Rare Diseases"/>
+                  
+              
+                </AttributeSet>
+                
+              
+                <Citation Type="general" Abbrev="IARC, 2008">
+                  
+                
+                  <ID Source="pmc">3075918</ID>
+                  
+              
+                </Citation>
+                
+              
+                <Citation Type="general" Abbrev="ACMG/NSGC, 2015">
+                  
+                
+                  <ID Source="PubMed">25394175</ID>
+                  
+              
+                </Citation>
+                
+              
+                <XRef ID="140162" DB="Orphanet"/>
+                
+              
+                <XRef ID="C0027672" DB="MedGen"/>
+                
+              
+                <XRef ID="D009386" DB="MeSH"/>
+                
+              
+                <XRef ID="MONDO:0015356" DB="MONDO"/>
+                
+            
+              </Trait>
+              
+          
+            </TraitSet>
+            
+          
+            <TraitSet ID="1880" Type="Disease" ContributesToAggregateClassification="true">
+              
+            
+              <Trait ID="6757" Type="Disease">
+                
+              
+                <Name>
+                  
+                
+                  <ElementValue Type="Preferred">Fanconi anemia complementation group O</ElementValue>
+                  
+                
+                  <XRef ID="MONDO:0013248" DB="MONDO"/>
+                  
+              
+                </Name>
+                
+              
+                <Symbol>
+                  
+                
+                  <ElementValue Type="Alternate">FANCO</ElementValue>
+                  
+                
+                  <XRef Type="MIM" ID="613390" DB="OMIM"/>
+                  
+              
+                </Symbol>
+                
+              
+                <AttributeSet>
+                  
+                
+                  <Attribute Type="GARD id" integerValue="15656"/>
+                  
+                
+                  <XRef ID="15656" DB="Office of Rare Diseases"/>
+                  
+              
+                </AttributeSet>
+                
+              
+                <AttributeSet>
+                  
+                
+                  <Attribute Type="public definition">Fanconi anemia (FA) is characterized by physical abnormalities, bone marrow failure, and increased risk for malignancy. Physical abnormalities, present in approximately 75% of affected individuals, include one or more of the following: short stature, abnormal skin pigmentation, skeletal malformations of the upper and/or lower limbs, microcephaly, and ophthalmic and genitourinary tract anomalies. Progressive bone marrow failure with pancytopenia typically presents in the first decade, often initially with thrombocytopenia or leukopenia. The incidence of acute myeloid leukemia is 13% by age 50 years. Solid tumors – particularly of the head and neck, skin, and genitourinary tract – are more common in individuals with FA.</Attribute>
+                  
+                
+                  <XRef ID="NBK1401" DB="GeneReviews"/>
+                  
+              
+                </AttributeSet>
+                
+              
+                <Citation Type="review" Abbrev="GeneReviews">
+                  
+                
+                  <ID Source="PubMed">20301575</ID>
+                  
+                
+                  <ID Source="BookShelf">NBK1401</ID>
+                  
+              
+                </Citation>
+                
+              
+                <Citation Type="Suggested Reading" Abbrev="FARF, 2008">
+                  
+                
+                  <URL>http://www.fanconi.org/images/uploads/other/Guidelines_for_Diagnosis_and_Management.pdf</URL>
+                  
+                
+                  <CitationText>Fanconi Anemia Research Fund, Guidelines for Diagnosis and Management (3rd Ed.), 2008 (See 2020 Update)</CitationText>
+                  
+              
+                </Citation>
+                
+              
+                <Citation Type="practice guideline" Abbrev="FARF, 2020">
+                  
+                
+                  <URL>https://www.fanconi.org/explore/clinical-care-guidelines</URL>
+                  
+                
+                  <CitationText>Fanconi Anemia Clinical Care Guidelines, Fifth Edition.</CitationText>
+                  
+              
+                </Citation>
+                
+              
+                <Citation Type="practice guideline" Abbrev="Fanconi Cancer Foundation, 2023">
+                  
+                
+                  <URL>https://fanconi.org/wp-content/uploads/2024/03/Chapter_2._Diagnosis__July_2023_.pdf</URL>
+                  
+                
+                  <CitationText>Diagnosis of Fanconi Anemia: Testing and Genetic Counseling - Chapter 2, Spring 2023 update</CitationText>
+                  
+              
+                </Citation>
+                
+              
+                <Citation Type="practice guideline" Abbrev="Fanconi Cancer Foundation, 2023">
+                  
+                
+                  <URL>https://fanconi.org/wp-content/uploads/2024/03/Chapter_3-_Hematologic_Issues_July2023.pdf</URL>
+                  
+                
+                  <CitationText>Clinical Care of Fanconi Anemia Hematologic Issues, Chapter 3, Summer 2023 Update</CitationText>
+                  
+              
+                </Citation>
+                
+              
+                <XRef ID="84" DB="Orphanet"/>
+                
+              
+                <XRef ID="C3150653" DB="MedGen"/>
+                
+              
+                <XRef ID="MONDO:0013248" DB="MONDO"/>
+                
+              
+                <XRef Type="MIM" ID="613390" DB="OMIM"/>
+                
+            
+              </Trait>
+              
+          
+            </TraitSet>
+            
+        
+          </ConditionList>
+          
+      
+        </GermlineClassification>
+        
+    
+      </Classifications>
+      
+    
+      <ClinicalAssertionList>
+        
+      
+        <ClinicalAssertion ID="2668201" SubmissionDate="2022-01-10" ContributesToAggregateClassification="true" DateLastUpdated="2022-01-12" DateCreated="2020-06-22">
+          
+        
+          <ClinVarSubmissionID localKey="Db4KrQBSZeoE7-orUyypkSR18AFAiaC5TsBK6DpklaA|MedGen:C0027672" submittedAssembly="GRCh37"/>
+          
+        
+          <ClinVarAccession Accession="SCV001359886" DateUpdated="2022-01-12" DateCreated="2020-06-22" Type="SCV" Version="2" SubmitterName="Color Diagnostics, LLC DBA Color Health" OrgID="505849" OrganizationCategory="laboratory"/>
+          
+        
+          <RecordStatus>current</RecordStatus>
+          
+        
+          <Classification DateLastEvaluated="2019-08-22">
+            
+          
+            <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+            
+          
+            <GermlineClassification>Uncertain significance</GermlineClassification>
+            
+          
+            <Comment>This missense variant replaces histidine with arginine at codon 82 of the RAD51C protein. Computational prediction tools and conservation analyses suggest that this variant may not impact protein structure and function. Splice site prediction tools suggest that this variant may not impact RNA splicing. To our knowledge, functional studies have not been performed for this variant. This variant has not been reported in individuals affected with hereditary cancer in the literature. This variant has not been identified in the general population by the Genome Aggregation Database (gnomAD). The available evidence is insufficient to determine the role of this variant in disease conclusively. Therefore, this variant is classified as a Variant of Uncertain Significance.</Comment>
+            
+        
+          </Classification>
+          
+        
+          <Assertion>variation to disease</Assertion>
+          
+        
+          <AttributeSet>
+            
+          
+            <Attribute Type="AssertionMethod">ACMG Guidelines, 2015</Attribute>
+            
+          
+            <Citation>
+              
+            
+              <ID Source="PubMed">25741868</ID>
+              
+          
+            </Citation>
+            
+        
+          </AttributeSet>
+          
+        
+          <ObservedInList>
+            
+          
+            <ObservedIn>
+              
+            
+              <Sample>
+                
+              
+                <Origin>germline</Origin>
+                
+              
+                <Species TaxonomyId="9606">human</Species>
+                
+              
+                <AffectedStatus>unknown</AffectedStatus>
+                
+            
+              </Sample>
+              
+            
+              <Method>
+                
+              
+                <TypePlatform>NGS</TypePlatform>
+                
+              
+                <MethodType>clinical testing</MethodType>
+                
+            
+              </Method>
+              
+            
+              <ObservedData>
+                
+              
+                <Attribute Type="Description">not provided</Attribute>
+                
+            
+              </ObservedData>
+              
+          
+            </ObservedIn>
+            
+        
+          </ObservedInList>
+          
+        
+          <SimpleAllele>
+            
+          
+            <GeneList>
+              
+            
+              <Gene Symbol="RAD51C"/>
+              
+          
+            </GeneList>
+            
+          
+            <VariantType>Variation</VariantType>
+            
+          
+            <AttributeSet>
+              
+            
+              <Attribute Type="HGVS">NM_058216.2:c.245A&gt;G</Attribute>
+              
+          
+            </AttributeSet>
+            
+        
+          </SimpleAllele>
+          
+        
+          <TraitSet Type="Disease">
+            
+          
+            <Trait Type="Disease">
+              
+            
+              <XRef DB="MedGen" ID="C0027672" Type="CUI"/>
+              
+          
+            </Trait>
+            
+        
+          </TraitSet>
+          
+        
+          <SubmissionNameList>
+            
+          
+            <SubmissionName>Color Genomics - ClinVar Submission - May2020 - SUB747</SubmissionName>
+            
+          
+            <SubmissionName>SUB10927044</SubmissionName>
+            
+        
+          </SubmissionNameList>
+          
+      
+        </ClinicalAssertion>
+        
+      
+        <ClinicalAssertion ID="7858022" SubmissionDate="2023-12-07" ContributesToAggregateClassification="true" DateLastUpdated="2023-12-30" DateCreated="2023-12-30">
+          
+        
+          <ClinVarSubmissionID localKey="NM_058216.3:c.245A&gt;G|OMIM:613399" submittedAssembly="GRCh37"/>
+          
+        
+          <ClinVarAccession Accession="SCV004207954" DateUpdated="2023-12-30" DateCreated="2023-12-30" Type="SCV" Version="1" SubmitterName="Baylor Genetics" OrgID="1006" OrganizationCategory="laboratory" OrgAbbreviation="BCM: BMGL"/>
+          
+        
+          <RecordStatus>current</RecordStatus>
+          
+        
+          <Classification DateLastEvaluated="2023-08-31">
+            
+          
+            <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+            
+          
+            <GermlineClassification>Uncertain significance</GermlineClassification>
+            
+        
+          </Classification>
+          
+        
+          <Assertion>variation to disease</Assertion>
+          
+        
+          <AttributeSet>
+            
+          
+            <Attribute Type="AssertionMethod">ACMG Guidelines, 2015</Attribute>
+            
+          
+            <Citation>
+              
+            
+              <ID Source="PubMed">25741868</ID>
+              
+          
+            </Citation>
+            
+        
+          </AttributeSet>
+          
+        
+          <ObservedInList>
+            
+          
+            <ObservedIn>
+              
+            
+              <Sample>
+                
+              
+                <Origin>unknown</Origin>
+                
+              
+                <Species TaxonomyId="9606">human</Species>
+                
+              
+                <AffectedStatus>unknown</AffectedStatus>
+                
+            
+              </Sample>
+              
+            
+              <Method>
+                
+              
+                <MethodType>clinical testing</MethodType>
+                
+            
+              </Method>
+              
+            
+              <ObservedData>
+                
+              
+                <Attribute Type="Description">not provided</Attribute>
+                
+            
+              </ObservedData>
+              
+          
+            </ObservedIn>
+            
+        
+          </ObservedInList>
+          
+        
+          <SimpleAllele>
+            
+          
+            <VariantType>Variation</VariantType>
+            
+          
+            <AttributeSet>
+              
+            
+              <Attribute Type="HGVS">NM_058216.3:c.245A&gt;G</Attribute>
+              
+          
+            </AttributeSet>
+            
+        
+          </SimpleAllele>
+          
+        
+          <TraitSet Type="Disease">
+            
+          
+            <Trait Type="Disease">
+              
+            
+              <XRef DB="OMIM" ID="613399" Type="MIM"/>
+              
+          
+            </Trait>
+            
+        
+          </TraitSet>
+          
+        
+          <SubmissionNameList>
+            
+          
+            <SubmissionName>SUB13856327</SubmissionName>
+            
+        
+          </SubmissionNameList>
+          
+      
+        </ClinicalAssertion>
+        
+      
+        <ClinicalAssertion ID="5223297" SubmissionDate="2024-04-24" ContributesToAggregateClassification="true" DateLastUpdated="2024-05-01" DateCreated="2022-11-29">
+          
+        
+          <ClinVarSubmissionID localKey="a878158|MedGen:C0027672" submittedAssembly="GRCh37"/>
+          
+        
+          <ClinVarAccession Accession="SCV002738191" DateUpdated="2024-05-01" DateCreated="2022-11-29" Type="SCV" Version="2" SubmitterName="Ambry Genetics" OrgID="61756" OrganizationCategory="laboratory"/>
+          
+        
+          <RecordStatus>current</RecordStatus>
+          
+        
+          <Classification DateLastEvaluated="2024-02-26">
+            
+          
+            <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+            
+          
+            <GermlineClassification>Likely benign</GermlineClassification>
+            
+          
+            <Citation>
+              
+            
+              <ID Source="PubMed">32885271</ID>
+              
+          
+            </Citation>
+            
+          
+            <Comment>This alteration is classified as likely benign based on a combination of the following: seen in unaffected individuals, population frequency, intact protein function, lack of segregation with disease, co-occurrence, RNA analysis, in silico models, amino acid conservation, lack of disease association in case-control studies, and/or the mechanism of disease or impacted region is inconsistent with a known cause of pathogenicity.</Comment>
+            
+        
+          </Classification>
+          
+        
+          <Assertion>variation to disease</Assertion>
+          
+        
+          <AttributeSet>
+            
+          
+            <Attribute Type="AssertionMethod">Ambry Variant Classification Scheme 2023</Attribute>
+            
+          
+            <Citation>
+              
+            
+              <URL>https://submit.ncbi.nlm.nih.gov/api/2.0/files/i9igeqse/ambry_variant_classification_scheme_2023.pdf/?format=attachment</URL>
+              
+          
+            </Citation>
+            
+        
+          </AttributeSet>
+          
+        
+          <ObservedInList>
+            
+          
+            <ObservedIn>
+              
+            
+              <Sample>
+                
+              
+                <Origin>germline</Origin>
+                
+              
+                <Species TaxonomyId="9606">human</Species>
+                
+              
+                <AffectedStatus>unknown</AffectedStatus>
+                
+            
+              </Sample>
+              
+            
+              <Method>
+                
+              
+                <MethodType>clinical testing</MethodType>
+                
+            
+              </Method>
+              
+            
+              <ObservedData>
+                
+              
+                <Attribute Type="Description">not provided</Attribute>
+                
+            
+              </ObservedData>
+              
+          
+            </ObservedIn>
+            
+        
+          </ObservedInList>
+          
+        
+          <SimpleAllele>
+            
+          
+            <GeneList>
+              
+            
+              <Gene Symbol="RAD51C"/>
+              
+          
+            </GeneList>
+            
+          
+            <VariantType>Variation</VariantType>
+            
+          
+            <AttributeSet>
+              
+            
+              <Attribute Type="HGVS">NM_058216.1:c.245A&gt;G</Attribute>
+              
+          
+            </AttributeSet>
+            
+        
+          </SimpleAllele>
+          
+        
+          <TraitSet Type="Disease">
+            
+          
+            <Trait Type="Disease">
+              
+            
+              <XRef DB="MedGen" ID="C0027672" Type="CUI"/>
+              
+          
+            </Trait>
+            
+        
+          </TraitSet>
+          
+        
+          <SubmissionNameList>
+            
+          
+            <SubmissionName>All AVA3 Novel and Update Variants_103122</SubmissionName>
+            
+          
+            <SubmissionName>FinalClinVarSubmissionFile_20140101to20240315_ava3_1</SubmissionName>
+            
+        
+          </SubmissionNameList>
+          
+      
+        </ClinicalAssertion>
+        
+      
+        <ClinicalAssertion ID="1479797" SubmissionDate="2025-02-07" ContributesToAggregateClassification="true" DateLastUpdated="2025-02-25" DateCreated="2018-05-28">
+          
+        
+          <ClinVarSubmissionID localKey="2750642|MedGen:C3150653" submittedAssembly="GRCh37"/>
+          
+        
+          <ClinVarAccession Accession="SCV000770040" DateUpdated="2025-02-25" DateCreated="2018-05-28" Type="SCV" Version="8" SubmitterName="Labcorp Genetics (formerly Invitae), Labcorp" OrgID="500031" OrganizationCategory="laboratory" OrgAbbreviation="Invitae"/>
+          
+        
+          <RecordStatus>current</RecordStatus>
+          
+        
+          <Classification DateLastEvaluated="2024-05-05">
+            
+          
+            <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+            
+          
+            <GermlineClassification>Uncertain significance</GermlineClassification>
+            
+          
+            <Comment>This sequence change replaces histidine, which is basic and polar, with arginine, which is basic and polar, at codon 82 of the RAD51C protein (p.His82Arg). This variant is not present in population databases (gnomAD no frequency). This variant has not been reported in the literature in individuals affected with RAD51C-related conditions. ClinVar contains an entry for this variant (Variation ID: 538766). Advanced modeling of protein sequence and biophysical properties (such as structural, functional, and spatial information, amino acid conservation, physicochemical variation, residue mobility, and thermodynamic stability) performed at Invitae indicates that this missense variant is not expected to disrupt RAD51C protein function with a negative predictive value of 80%. In summary, the available evidence is currently insufficient to determine the role of this variant in disease. Therefore, it has been classified as a Variant of Uncertain Significance.</Comment>
+            
+        
+          </Classification>
+          
+        
+          <Assertion>variation to disease</Assertion>
+          
+        
+          <AttributeSet>
+            
+          
+            <Attribute Type="AssertionMethod">Invitae Variant Classification Sherloc (09022015)</Attribute>
+            
+          
+            <Citation>
+              
+            
+              <ID Source="PubMed">28492532</ID>
+              
+          
+            </Citation>
+            
+        
+          </AttributeSet>
+          
+        
+          <ObservedInList>
+            
+          
+            <ObservedIn>
+              
+            
+              <Sample>
+                
+              
+                <Origin>germline</Origin>
+                
+              
+                <Species TaxonomyId="9606">human</Species>
+                
+              
+                <AffectedStatus>unknown</AffectedStatus>
+                
+            
+              </Sample>
+              
+            
+              <Method>
+                
+              
+                <MethodType>clinical testing</MethodType>
+                
+            
+              </Method>
+              
+            
+              <ObservedData>
+                
+              
+                <Attribute Type="Description">not provided</Attribute>
+                
+            
+              </ObservedData>
+              
+          
+            </ObservedIn>
+            
+        
+          </ObservedInList>
+          
+        
+          <SimpleAllele>
+            
+          
+            <GeneList>
+              
+            
+              <Gene Symbol="RAD51C"/>
+              
+          
+            </GeneList>
+            
+          
+            <VariantType>Variation</VariantType>
+            
+          
+            <AttributeSet>
+              
+            
+              <Attribute Type="HGVS">NC_000017.10:g.56772391A&gt;G</Attribute>
+              
+          
+            </AttributeSet>
+            
+        
+          </SimpleAllele>
+          
+        
+          <TraitSet Type="Disease">
+            
+          
+            <Trait Type="Disease">
+              
+            
+              <XRef DB="MedGen" ID="C3150653" Type="CUI"/>
+              
+          
+            </Trait>
+            
+        
+          </TraitSet>
+          
+        
+          <SubmissionNameList>
+            
+          
+            <SubmissionName>SUB11431369</SubmissionName>
+            
+          
+            <SubmissionName>SUB12507860</SubmissionName>
+            
+          
+            <SubmissionName>SUB14200283</SubmissionName>
+            
+          
+            <SubmissionName>SUB15075391</SubmissionName>
+            
+          
+            <SubmissionName>SUB8755776</SubmissionName>
+            
+        
+          </SubmissionNameList>
+          
+      
+        </ClinicalAssertion>
+        
+      
+        <ClinicalAssertion ID="11372253" SubmissionDate="2025-03-18" ContributesToAggregateClassification="true" DateLastUpdated="2025-04-28" DateCreated="2025-04-28">
+          
+        
+          <ClinVarSubmissionID localKey="NM_058216.3:c.245A&gt;G|OMIM:613399" submittedAssembly="GRCh37"/>
+          
+        
+          <ClinVarAccession Accession="SCV005918787" DateUpdated="2025-04-28" DateCreated="2025-04-28" Type="SCV" Version="1" SubmitterName="Department of Pathology and Laboratory Medicine, Sinai Health System" OrgID="506152" OrganizationCategory="laboratory" OrgAbbreviation="PLM-SHS"/>
+          
+        
+          <RecordStatus>current</RecordStatus>
+          
+        
+          <Classification DateLastEvaluated="2017-06-14">
+            
+          
+            <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+            
+          
+            <GermlineClassification>Uncertain significance</GermlineClassification>
+            
+        
+          </Classification>
+          
+        
+          <Assertion>variation to disease</Assertion>
+          
+        
+          <AttributeSet>
+            
+          
+            <Attribute Type="AssertionMethod">ACMG Guidelines, 2015</Attribute>
+            
+          
+            <Citation>
+              
+            
+              <ID Source="PubMed">25741868</ID>
+              
+          
+            </Citation>
+            
+        
+          </AttributeSet>
+          
+        
+          <ObservedInList>
+            
+          
+            <ObservedIn>
+              
+            
+              <Sample>
+                
+              
+                <Origin>germline</Origin>
+                
+              
+                <Species TaxonomyId="9606">human</Species>
+                
+              
+                <AffectedStatus>yes</AffectedStatus>
+                
+            
+              </Sample>
+              
+            
+              <Method>
+                
+              
+                <MethodType>clinical testing</MethodType>
+                
+            
+              </Method>
+              
+            
+              <ObservedData>
+                
+              
+                <Attribute Type="Description">not provided</Attribute>
+                
+            
+              </ObservedData>
+              
+          
+            </ObservedIn>
+            
+        
+          </ObservedInList>
+          
+        
+          <SimpleAllele>
+            
+          
+            <GeneList>
+              
+            
+              <Gene Symbol="RAD51C"/>
+              
+          
+            </GeneList>
+            
+          
+            <VariantType>Variation</VariantType>
+            
+          
+            <AttributeSet>
+              
+            
+              <Attribute Type="HGVS">NM_058216.3:c.245A&gt;G</Attribute>
+              
+          
+            </AttributeSet>
+            
+        
+          </SimpleAllele>
+          
+        
+          <TraitSet Type="Disease">
+            
+          
+            <Trait Type="Disease">
+              
+            
+              <XRef DB="OMIM" ID="613399" Type="MIM"/>
+              
+          
+            </Trait>
+            
+        
+          </TraitSet>
+          
+        
+          <SubmissionNameList>
+            
+          
+            <SubmissionName>SUB15183097</SubmissionName>
+            
+        
+          </SubmissionNameList>
+          
+      
+        </ClinicalAssertion>
+        
+    
+      </ClinicalAssertionList>
+      
+    
+      <TraitMappingList>
+        
+      
+        <TraitMapping ClinicalAssertionID="7858022" TraitType="Disease" MappingType="XRef" MappingValue="613399" MappingRef="OMIM">
+          
+        
+          <MedGen CUI="C3150659" Name="Breast-ovarian cancer, familial, susceptibility to, 3"/>
+          
+      
+        </TraitMapping>
+        
+      
+        <TraitMapping ClinicalAssertionID="1479797" TraitType="Disease" MappingType="XRef" MappingValue="C3150653" MappingRef="MedGen">
+          
+        
+          <MedGen CUI="C3150653" Name="Fanconi anemia complementation group O"/>
+          
+      
+        </TraitMapping>
+        
+      
+        <TraitMapping ClinicalAssertionID="11372253" TraitType="Disease" MappingType="XRef" MappingValue="613399" MappingRef="OMIM">
+          
+        
+          <MedGen CUI="C3150659" Name="Breast-ovarian cancer, familial, susceptibility to, 3"/>
+          
+      
+        </TraitMapping>
+        
+      
+        <TraitMapping ClinicalAssertionID="2668201" TraitType="Disease" MappingType="XRef" MappingValue="C0027672" MappingRef="MedGen">
+          
+        
+          <MedGen CUI="C0027672" Name="Hereditary cancer-predisposing syndrome"/>
+          
+      
+        </TraitMapping>
+        
+      
+        <TraitMapping ClinicalAssertionID="5223297" TraitType="Disease" MappingType="XRef" MappingValue="C0027672" MappingRef="MedGen">
+          
+        
+          <MedGen CUI="C0027672" Name="Hereditary cancer-predisposing syndrome"/>
+          
+      
+        </TraitMapping>
+        
+    
+      </TraitMappingList>
+      
+  
+    </ClassifiedRecord>
+    
+
+  </VariationArchive>
+  
+
+</ClinVarResult-Set>
+
+XML retrieval completed!
